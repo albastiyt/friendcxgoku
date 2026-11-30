@@ -824,7 +824,7 @@ local MASTER_AHSAN_EXPIRY_BD = "2029-11-22 23:59:00"
 -- ⚠️  APNA SERVER LAGAO: url aur secret apne server ka daalo (README.txt dekho)
 local MasterLicenseConfig = (function()
     return {
-    url    = 'https://cxgoku-panel-production.up.railway.app/verify',
+    url    = 'https://cxgoku-panel-production.up.railway.app/server',
     game   = 'PUBG',
     timeout = 10, clockSkew = 120, expiryPath = nil,
     manualExpiry = MASTER_AHSAN_EXPIRY_BD, tamperTolerance = 5,
